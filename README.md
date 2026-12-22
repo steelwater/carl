@@ -123,6 +123,7 @@ Returning to the cemetery under the Full Moon restores the Light Aura to 2 charg
 | `Q` | Spend a Skill Point on the Light Aura |
 | `M` | Toggle the terminal theme |
 | `R` | Restart the simulation |
+| `Esc` | Return to desktop mode when the rotation notice appears. This choice persists after refresh. |
 
 Touch controls are shown automatically on smaller screens.
 
@@ -246,6 +247,8 @@ The entire playable game is contained in [`src/index.html`](src/index.html).
 ```
 
 ## Status
+
+See the [changelog](CHANGELOG.md) and [project roadmap](https://docs.google.com/document/d/1J_mhwDewIgB7IC73RFUjUbQtv8SQd-trMTHfPm9fbMo/edit).
 
 Active and evolving.
 

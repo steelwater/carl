@@ -791,6 +791,7 @@
     <div class="orientation-card">
       <h2>Portrait mode required</h2>
       <p>Rotate your device back to portrait to continue Runic Labyrinth.</p>
+      <p>Press ESC to cancel.</p>
       <p>Landscape support for the portrait-friendly interface can be added in a later update.</p>
     </div>
   </div>
@@ -1290,6 +1291,12 @@
 
         window.addEventListener('keydown', event => {
           const key = event.key.toLowerCase();
+
+          if (key === 'escape' && document.body.classList.contains('portrait-blocked')) {
+            event.preventDefault();
+            this.setLayout('desktop', true);
+            return;
+          }
 
           if (this.handleSecretCode(key)) {
             event.preventDefault();
